@@ -1,0 +1,118 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 0 15px;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+
+}
+
+.navbar {
+    background-color: rgba(255, 255, 255, 0);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 15px;
+    margin-top: 15px;
+}
+
+.navlink {
+    color:rgb(255, 0, 0);
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+.navlink:hover {
+    background-color: rgb(206, 167, 167);
+}
+
+.logo{
+    max-width: 20%;
+    height: auto;
+}
+
+.index-img{
+    width: 20%;
+    height: 20%;
+}
+
+.flex-row{
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/*Horizontal Line*/
+hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid #cccccc;
+}
+
+
+
+
+.btn{
+    display: block;
+    width: 20%;
+    margin-top: 20px;
+    padding: 10px;
+    font-size: 16px;
+    color: rgb(255, 244, 244);
+    background-color:rgb(168, 22, 22);
+    border:none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+}
+
+.btn:hover{
+    background: rgb(156, 83, 83);
+}
+
+
+.page-header{
+    background-color: #000000;
+    color: white;
+    margin-top: 3px;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.page-header-safe{
+    background-color: rgb(46, 105, 46);
+    color: white;
+    margin-top: 3px;
+    padding: 15px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.page-img{
+    width: 500px;
+    height: 425px;
+    margin-top:10px;
+}
+
+.center-img{
+    display: block;
+    margin: 15px auto;
+}
+
+
+
+
+code{
+    color:rgb(1, 163, 12);
+}
